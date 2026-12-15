@@ -8363,6 +8363,245 @@
     <!-- Gazette / News -->
     <div class="pane active" id="pane-gazette">
       <div class="news-wrap">
+        <!-- ===== Article: Five Teams Never Left ===== -->
+        <article class="news-article">
+          <style>
+            .fp-sec { margin: 26px 0 22px; }
+            .fp-hd { display: flex; align-items: baseline; gap: 10px; font-family: 'Archivo', system-ui, sans-serif; margin-bottom: 10px; border-bottom: 1px solid #1e3a55; padding-bottom: 7px; }
+            .fp-hd-n { font-size: 10.5px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; color: #C9A227; }
+            .fp-hd-t { font-size: 15px; font-weight: 800; color: #e8f4ff; letter-spacing: .01em; }
+            .fp-note { font-family: 'Archivo', system-ui, sans-serif; font-size: 10px; color: #7a9ab8; letter-spacing: .04em; margin: 6px 0 12px; }
+            .fp-duel { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 4px 0 14px; font-family: 'Archivo', system-ui, sans-serif; }
+            .fp-card { background: #0b1e30; border: 1px solid #1e3a55; border-radius: 8px; padding: 11px 13px; min-width: 0; }
+            .fp-card-lbl { font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: #7a9ab8; }
+            .fp-card-big { font-size: 30px; font-weight: 800; color: #C9A227; font-variant-numeric: tabular-nums; line-height: 1.1; margin: 4px 0 2px; }
+            .fp-card-sub { font-size: 12px; color: #d6e4f2; line-height: 1.35; }
+            .fp-card-sub b { color: #e8f4ff; }
+            .fp-strip { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 3px; margin: 8px 0 4px; font-family: 'Archivo', system-ui, sans-serif; }
+            .fp-cell { height: 30px; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 9.5px; font-weight: 800; color: #08131f; letter-spacing: .02em; }
+            .fp-wk { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 3px; font-family: 'Archivo', system-ui, sans-serif; font-size: 8.5px; color: #4a7a9b; text-align: center; }
+            .fp-key { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 9px 0 12px; font-family: 'Archivo', system-ui, sans-serif; font-size: 11px; color: #d6e4f2; }
+            .fp-key span { display: inline-flex; align-items: center; gap: 6px; }
+            .fp-key i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+            .c-wb { background: #5aa9e6; } .c-pg { background: #a98be0; } .c-mn { background: #46c2a5; } .c-dp { background: #e3a36b; }
+            .c-tp { background: #C9A227; } .c-bl { background: #d98bb5; } .c-wv { background: #8fcf6a; }
+            .fp-cmp { width: 100%; border-collapse: collapse; margin: 4px 0 14px; font-family: 'Archivo', system-ui, sans-serif; }
+            .fp-cmp th { font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: #7a9ab8; padding: 0 0 7px; border-bottom: 1px solid #1e3a55; }
+            .fp-cmp th:first-child, .fp-cmp td:first-child { text-align: right; width: 32%; }
+            .fp-cmp th:last-child, .fp-cmp td:last-child { text-align: left; width: 32%; }
+            .fp-cmp td { padding: 8px 0; border-bottom: 1px solid rgba(30,58,85,.5); font-size: 15px; font-weight: 700; color: #e8f4ff; font-variant-numeric: tabular-nums; }
+            .fp-cmp td.fp-mid { text-align: center; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: #7a9ab8; padding: 8px 10px; }
+            .fp-cmp td.edge { color: #C9A227; }
+            .fp-cmp tr:last-child td { border-bottom: none; }
+            .fp-half { width: 100%; border-collapse: collapse; margin: 4px 0 14px; font-family: 'Archivo', system-ui, sans-serif; }
+            .fp-half th { font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; color: #7a9ab8; text-align: left; padding: 0 8px 7px 0; border-bottom: 1px solid #1e3a55; }
+            .fp-half td { padding: 6px 8px 6px 0; border-bottom: 1px solid rgba(30,58,85,.5); font-size: 12.5px; color: #d6e4f2; vertical-align: middle; }
+            .fp-half tr:last-child td { border-bottom: none; }
+            .fp-half .tm { font-weight: 700; color: #e8f4ff; white-space: nowrap; }
+            .fp-half .n { font-variant-numeric: tabular-nums; font-weight: 700; color: #e8f4ff; text-align: right; width: 38px; white-space: nowrap; }
+            .fp-bars { display: flex; flex-direction: column; gap: 3px; min-width: 90px; }
+            .fp-bar { height: 6px; border-radius: 0 3px 3px 0; }
+            .fp-bar.a { background: #4a7a9b; } .fp-bar.b { background: #C9A227; }
+            .fp-chg { font-size: 10px; font-weight: 800; padding: 2px 6px; border-radius: 4px; border: 1px solid; white-space: nowrap; font-variant-numeric: tabular-nums; }
+            .fp-chg.up { color: #2ecc71; border-color: rgba(46,204,113,.45); }
+            .fp-chg.dn { color: #e07a7a; border-color: rgba(224,122,122,.45); }
+            .fp-bowl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 4px 0 10px; font-family: 'Archivo', system-ui, sans-serif; }
+            .fp-tie { background: #0b1e30; border: 1px solid #1e3a55; border-radius: 8px; overflow: hidden; }
+            .fp-tie-hd { font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: #7a9ab8; padding: 7px 12px; border-bottom: 1px solid #1e3a55; }
+            .fp-tie-row { display: flex; align-items: center; gap: 9px; padding: 8px 12px; font-size: 13px; font-weight: 700; color: #e8f4ff; }
+            .fp-tie-row + .fp-tie-row { border-top: 1px solid rgba(30,58,85,.5); }
+            .fp-seed { font-size: 10px; font-weight: 800; color: #08131f; background: #7a9ab8; border-radius: 3px; padding: 1px 5px; font-variant-numeric: tabular-nums; }
+            .fp-seed.gold { background: #C9A227; }
+            .fp-rules { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 12px; font-family: 'Archivo', system-ui, sans-serif; }
+            .fp-rule { font-size: 11px; font-weight: 700; color: #d6e4f2; border: 1px solid #1e3a55; border-radius: 999px; padding: 4px 11px; }
+            .fp-rule b { color: #C9A227; }
+            .fp-spoons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 4px 0 12px; font-family: 'Archivo', system-ui, sans-serif; }
+            .fp-spoon { border: 1px dashed #1e3a55; border-radius: 8px; padding: 8px 10px; text-align: center; }
+            .fp-spoon-y { font-size: 10px; font-weight: 800; color: #7a9ab8; letter-spacing: .1em; }
+            .fp-spoon-t { font-size: 12.5px; font-weight: 700; color: #e8f4ff; margin-top: 3px; }
+            .fp-spoon-s { font-size: 10.5px; color: #7a9ab8; margin-top: 2px; }
+            .fp-field { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 4px 0 14px; font-family: 'Archivo', system-ui, sans-serif; }
+            .fp-tm { background: #0b1e30; border: 1px solid #1e3a55; border-radius: 8px; padding: 10px 11px; min-width: 0; }
+            .fp-tm.bye { border-color: rgba(201,162,39,.55); }
+            .fp-tm-top { display: flex; align-items: center; gap: 7px; }
+            .fp-tm-n { font-size: 12.5px; font-weight: 800; color: #e8f4ff; line-height: 1.2; }
+            .fp-tm-st { font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: #7a9ab8; margin-top: 6px; }
+            .fp-tm.bye .fp-tm-st { color: #C9A227; }
+            .fp-cups { margin-top: 6px; font-size: 11px; color: #d6e4f2; line-height: 1.4; }
+            .fp-cups .none { color: #e07a7a; }
+            @media (max-width: 560px) {
+              .fp-duel, .fp-bowl { grid-template-columns: 1fr; }
+              .fp-field { grid-template-columns: 1fr 1fr; }
+              .fp-cell { font-size: 8px; height: 26px; }
+              .fp-cmp td { font-size: 13.5px; }
+              .fp-bars { min-width: 60px; }
+            }
+          </style>
+          <div class="masthead">
+            <div class="masthead-title">The No Punt Intended Gazette</div>
+            <div class="masthead-sub">Season 2026 &middot; From the Editor&rsquo;s Desk</div>
+          </div>
+          <div class="article-date">Published 15 December 2026</div>
+
+          <div class="article-head">&#128240; The Regular Season &middot; Final Positions</div>
+          <div class="article-sub">Five Teams Never Left the Top Six. The Sixth Seat Had Three Tenants.</div>
+          <div class="dc-byline" style="margin:-8px 0 16px;">A dispatch from the Editor in Chief</div>
+
+          <p class="dc-lead">Fourteen weeks, twenty-eight results a team, and the regular season is filed. Two weeks ago this office ran twenty thousand simulations and gave the <strong>Worthing Wolverines</strong> a ninety-three per cent chance of the playoffs and the <strong>Thames-side Tapirs</strong> eighteen. The Tapirs are in and the Wolverines are in the toilet bowl. The simulations have been spoken to.</p>
+
+          <table class="ap-tbl">
+            <thead>
+              <tr>
+                <th>Seed</th>
+                <th>Team</th>
+                <th>Rec</th>
+                <th>Points</th>
+                <th>Week 15</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="ap-num">1</td><td class="ap-team">Portsmouth Pangolins</td><td class="ap-rec">19&ndash;9</td><td class="ap-num">1,843.08</td><td><span class="ap-tag robbed">Bye</span></td></tr>
+              <tr><td class="ap-num">2</td><td class="ap-team">Wilsons Waterboys</td><td class="ap-rec">19&ndash;9</td><td class="ap-num">1,835.14</td><td><span class="ap-tag robbed">Bye</span></td></tr>
+              <tr><td class="ap-num">3</td><td class="ap-team">Unsolicited Dak Pics</td><td class="ap-rec">18&ndash;10</td><td class="ap-num">1,777.88</td><td><span class="ap-tag">v Tapirs</span></td></tr>
+              <tr><td class="ap-num">4</td><td class="ap-team">Comatose Minnows</td><td class="ap-rec">18&ndash;10</td><td class="ap-num">1,777.66</td><td><span class="ap-tag">v Sleazehawks</span></td></tr>
+              <tr><td class="ap-num">5</td><td class="ap-team">Swainley Sleazehawks</td><td class="ap-rec">16&ndash;12</td><td class="ap-num">1,723.56</td><td><span class="ap-tag">v Minnows</span></td></tr>
+              <tr><td class="ap-num">6</td><td class="ap-team">Thames-side Tapirs</td><td class="ap-rec">15&ndash;13</td><td class="ap-num">1,612.68</td><td><span class="ap-tag">v Dak Pics</span></td></tr>
+              <tr><td class="ap-num">7</td><td class="ap-team">Worthing Wolverines</td><td class="ap-rec">14&ndash;14</td><td class="ap-num">1,791.80</td><td><span class="ap-tag flattered">v Bison</span></td></tr>
+              <tr><td class="ap-num">8</td><td class="ap-team">Beeford Ballers</td><td class="ap-rec">10&ndash;18</td><td class="ap-num">1,579.34</td><td><span class="ap-tag flattered">v Cougars</span></td></tr>
+              <tr><td class="ap-num">9</td><td class="ap-team">Cholsey Cougars</td><td class="ap-rec">6&ndash;22</td><td class="ap-num">1,437.90</td><td><span class="ap-tag flattered">v Ballers</span></td></tr>
+              <tr><td class="ap-num">10</td><td class="ap-team">Burley Bison</td><td class="ap-rec">5&ndash;23</td><td class="ap-num">1,421.04</td><td><span class="ap-tag flattered">v Wolverines</span></td></tr>
+            </tbody>
+          </table>
+
+          <!-- One: photo finishes + leader strip -->
+          <div class="fp-sec">
+            <div class="fp-hd"><span class="fp-hd-n">One</span><span class="fp-hd-t">Settled by points</span></div>
+            <div class="fp-duel">
+              <div class="fp-card">
+                <div class="fp-card-lbl">Top seed &middot; both 19&ndash;9</div>
+                <div class="fp-card-big">7.94</div>
+                <div class="fp-card-sub"><b>Pangolins</b> 1,843.08 over <b>Waterboys</b> 1,835.14</div>
+              </div>
+              <div class="fp-card">
+                <div class="fp-card-lbl">Third seed &middot; both 18&ndash;10</div>
+                <div class="fp-card-big">0.22</div>
+                <div class="fp-card-sub"><b>Dak Pics</b> 1,777.88 over <b>Minnows</b> 1,777.66</div>
+              </div>
+            </div>
+            <div class="fp-note">Top of the table after each week</div>
+            <div class="fp-strip" role="img" aria-label="League leader after each week: Minnows week 1, Dak Pics week 2, Waterboys weeks 3 to 7, then Pangolins and Waterboys alternating from week 8 to week 14, Pangolins last.">
+              <div class="fp-cell c-mn">Mn</div><div class="fp-cell c-dp">DP</div><div class="fp-cell c-wb">Wb</div><div class="fp-cell c-wb">Wb</div><div class="fp-cell c-wb">Wb</div><div class="fp-cell c-wb">Wb</div><div class="fp-cell c-wb">Wb</div><div class="fp-cell c-pg">Pg</div><div class="fp-cell c-wb">Wb</div><div class="fp-cell c-pg">Pg</div><div class="fp-cell c-wb">Wb</div><div class="fp-cell c-pg">Pg</div><div class="fp-cell c-wb">Wb</div><div class="fp-cell c-pg">Pg</div>
+            </div>
+            <div class="fp-wk"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span></div>
+            <div class="fp-key"><span><i class="c-wb"></i>Waterboys</span><span><i class="c-pg"></i>Pangolins</span><span><i class="c-mn"></i>Minnows</span><span><i class="c-dp"></i>Dak Pics</span></div>
+            <p class="dc-lead">The lead changed hands after every one of the last seven weeks. The Waterboys led after eight of the fourteen, and the <strong>Pangolins</strong> happened to be holding it when the music stopped.</p>
+          </div>
+
+          <!-- Two: sixth seat strip -->
+          <div class="fp-sec">
+            <div class="fp-hd"><span class="fp-hd-n">Two</span><span class="fp-hd-t">The sixth seat</span></div>
+            <p class="dc-lead">The Pangolins, Waterboys, Dak Pics, Minnows and <strong>Sleazehawks</strong> were inside the top six after every single week. The race was for one chair.</p>
+            <div class="fp-note">Who held the last playoff place after each week</div>
+            <div class="fp-strip" role="img" aria-label="Sixth seat holder: Tapirs week 1, Ballers weeks 2 to 6, Wolverines weeks 7 to 13, Tapirs week 14.">
+              <div class="fp-cell c-tp">Tp</div><div class="fp-cell c-bl">Bl</div><div class="fp-cell c-bl">Bl</div><div class="fp-cell c-bl">Bl</div><div class="fp-cell c-bl">Bl</div><div class="fp-cell c-bl">Bl</div><div class="fp-cell c-wv">Wv</div><div class="fp-cell c-wv">Wv</div><div class="fp-cell c-wv">Wv</div><div class="fp-cell c-wv">Wv</div><div class="fp-cell c-wv">Wv</div><div class="fp-cell c-wv">Wv</div><div class="fp-cell c-wv">Wv</div><div class="fp-cell c-tp">Tp</div>
+            </div>
+            <div class="fp-wk"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span></div>
+            <div class="fp-key"><span><i class="c-tp"></i>Tapirs</span><span><i class="c-bl"></i>Ballers</span><span><i class="c-wv"></i>Wolverines</span></div>
+            <p class="dc-lead">The <strong>Ballers</strong> were second after Week 3. The Wolverines sat in a playoff place for seven straight weeks. The Tapirs had it after Week 1, spent twelve weeks outside, and took it back at the one moment it counted.</p>
+          </div>
+
+          <!-- Three: head-to-head comparison -->
+          <div class="fp-sec">
+            <div class="fp-hd"><span class="fp-hd-n">Three</span><span class="fp-hd-t">What made the difference</span></div>
+            <table class="fp-cmp">
+              <thead><tr><th>Wolverines</th><th></th><th>Tapirs</th></tr></thead>
+              <tbody>
+                <tr><td class="edge">1,791.80</td><td class="fp-mid">Points scored</td><td>1,612.68</td></tr>
+                <tr><td class="edge">76&ndash;50</td><td class="fp-mid">v every team, every week</td><td>59&ndash;67</td></tr>
+                <tr><td>6</td><td class="fp-mid">Head-to-head wins</td><td class="edge">8</td></tr>
+                <tr><td>1,750.04</td><td class="fp-mid">Points against</td><td class="edge">1,658.66</td></tr>
+                <tr><td>0&ndash;2</td><td class="fp-mid">Games under 5 points</td><td class="edge">1&ndash;1</td></tr>
+                <tr><td>199.22</td><td class="fp-mid">Left on the bench</td><td class="edge">183.58</td></tr>
+              </tbody>
+            </table>
+            <p class="dc-lead">On points it should not have been close. The Wolverines faced the second-most points in the league and lost both games settled by under five. But the schedule did not do it all. They left more on the bench than any team in the league, and their best lineup would have won three more head-to-heads and cleared the median four more times. Any one of those seven would have been enough. The last was Week 14: Jayden Daniels on the bench, 14.66.</p>
+          </div>
+
+          <!-- Four: first half v second half -->
+          <div class="fp-sec">
+            <div class="fp-hd"><span class="fp-hd-n">Four</span><span class="fp-hd-t">Early and late</span></div>
+            <div class="fp-note">Wins from 14 results &middot; <span style="color:#4a7a9b">&#9632;</span> Weeks 1&ndash;7 &nbsp; <span style="color:#C9A227">&#9632;</span> Weeks 8&ndash;14</div>
+            <table class="fp-half">
+              <thead><tr><th>Team</th><th class="n">1&ndash;7</th><th class="n">8&ndash;14</th><th></th><th>Change</th></tr></thead>
+              <tbody>
+                <tr><td class="tm">Tapirs</td><td class="n">5</td><td class="n">10</td><td><div class="fp-bars"><div class="fp-bar a" style="width:35.7%"></div><div class="fp-bar b" style="width:71.4%"></div></div></td><td><span class="fp-chg up">+5</span></td></tr>
+                <tr><td class="tm">Dak Pics</td><td class="n">8</td><td class="n">10</td><td><div class="fp-bars"><div class="fp-bar a" style="width:57.1%"></div><div class="fp-bar b" style="width:71.4%"></div></div></td><td><span class="fp-chg up">+2</span></td></tr>
+                <tr><td class="tm">Pangolins</td><td class="n">11</td><td class="n">8</td><td><div class="fp-bars"><div class="fp-bar a" style="width:78.6%"></div><div class="fp-bar b" style="width:57.1%"></div></div></td><td><span class="fp-chg dn">&minus;3</span></td></tr>
+                <tr><td class="tm">Waterboys</td><td class="n">11</td><td class="n">8</td><td><div class="fp-bars"><div class="fp-bar a" style="width:78.6%"></div><div class="fp-bar b" style="width:57.1%"></div></div></td><td><span class="fp-chg dn">&minus;3</span></td></tr>
+                <tr><td class="tm">Wolverines</td><td class="n">6</td><td class="n">8</td><td><div class="fp-bars"><div class="fp-bar a" style="width:42.9%"></div><div class="fp-bar b" style="width:57.1%"></div></div></td><td><span class="fp-chg up">+2</span></td></tr>
+                <tr><td class="tm">Minnows</td><td class="n">11</td><td class="n">7</td><td><div class="fp-bars"><div class="fp-bar a" style="width:78.6%"></div><div class="fp-bar b" style="width:50%"></div></div></td><td><span class="fp-chg dn">&minus;4</span></td></tr>
+                <tr><td class="tm">Sleazehawks</td><td class="n">9</td><td class="n">7</td><td><div class="fp-bars"><div class="fp-bar a" style="width:64.3%"></div><div class="fp-bar b" style="width:50%"></div></div></td><td><span class="fp-chg dn">&minus;2</span></td></tr>
+                <tr><td class="tm">Ballers</td><td class="n">6</td><td class="n">4</td><td><div class="fp-bars"><div class="fp-bar a" style="width:42.9%"></div><div class="fp-bar b" style="width:28.6%"></div></div></td><td><span class="fp-chg dn">&minus;2</span></td></tr>
+                <tr><td class="tm">Cougars</td><td class="n">2</td><td class="n">4</td><td><div class="fp-bars"><div class="fp-bar a" style="width:14.3%"></div><div class="fp-bar b" style="width:28.6%"></div></div></td><td><span class="fp-chg up">+2</span></td></tr>
+                <tr><td class="tm">Bison</td><td class="n">1</td><td class="n">4</td><td><div class="fp-bars"><div class="fp-bar a" style="width:7.1%"></div><div class="fp-bar b" style="width:28.6%"></div></div></td><td><span class="fp-chg up">+3</span></td></tr>
+              </tbody>
+            </table>
+            <p class="dc-lead">The first half belonged to the Waterboys, 982.20 points and eleven wins. The second belonged to the <strong>Dak Pics</strong>, 926.86 points after Week 7, more than anyone, and to the Tapirs, who doubled their win count. The defending champions arrive in better form than either team with a bye. The Ballers fielded their best possible lineup eight times, more than anyone. Had they done it every week they would have finished on 1,678.44, still fewer than five of the six playoff teams scored with their mistakes left in.</p>
+          </div>
+
+          <!-- Five: toilet bowl -->
+          <div class="fp-sec">
+            <div class="fp-hd"><span class="fp-hd-n">Five</span><span class="fp-hd-t">The toilet bowl</span></div>
+            <div class="fp-bowl">
+              <div class="fp-tie">
+                <div class="fp-tie-hd">Week 15 &middot; 7th v 10th</div>
+                <div class="fp-tie-row"><span class="fp-seed">7</span>Worthing Wolverines</div>
+                <div class="fp-tie-row"><span class="fp-seed">10</span>Burley Bison</div>
+              </div>
+              <div class="fp-tie">
+                <div class="fp-tie-hd">Week 15 &middot; 8th v 9th</div>
+                <div class="fp-tie-row"><span class="fp-seed">8</span>Beeford Ballers</div>
+                <div class="fp-tie-row"><span class="fp-seed">9</span>Cholsey Cougars</div>
+              </div>
+            </div>
+            <div class="fp-rules"><span class="fp-rule">Win twice &rarr; <b>7th</b></span><span class="fp-rule">Lose twice &rarr; <b>10th</b> &#129348;</span></div>
+            <div class="fp-note">The last three to finish tenth</div>
+            <div class="fp-spoons">
+              <div class="fp-spoon"><div class="fp-spoon-y">2023</div><div class="fp-spoon-t">Mimzville Crusaders</div><div class="fp-spoon-s">7th in the regular season</div></div>
+              <div class="fp-spoon"><div class="fp-spoon-y">2024</div><div class="fp-spoon-t">Cholsey Cougars</div><div class="fp-spoon-s">10th in the regular season</div></div>
+              <div class="fp-spoon"><div class="fp-spoon-y">2025</div><div class="fp-spoon-t">Worthing Wolverines</div><div class="fp-spoon-s">8th in the regular season</div></div>
+            </div>
+            <p class="dc-lead">The Wolverines open against the <strong>Bison</strong>, the team that beat them on Sunday and sent them here, and they know better than anyone that eighth or seventh is no protection. The Bison have been bottom of the table every week since Week 6. In 2025 they finished it bottom and climbed to seventh.</p>
+          </div>
+
+          <!-- Six: the field -->
+          <div class="fp-sec">
+            <div class="fp-hd"><span class="fp-hd-n">Six</span><span class="fp-hd-t">The bracket</span></div>
+            <div class="fp-field">
+              <div class="fp-tm bye"><div class="fp-tm-top"><span class="fp-seed gold">1</span><span class="fp-tm-n">Pangolins</span></div><div class="fp-tm-st">Bye</div><div class="fp-cups"><span class="none">No titles</span> &middot; 0&ndash;14 in 2018</div></div>
+              <div class="fp-tm bye"><div class="fp-tm-top"><span class="fp-seed gold">2</span><span class="fp-tm-n">Waterboys</span></div><div class="fp-tm-st">Bye</div><div class="fp-cups">Champions 2019, 2023</div></div>
+              <div class="fp-tm"><div class="fp-tm-top"><span class="fp-seed">3</span><span class="fp-tm-n">Dak Pics</span></div><div class="fp-tm-st">v Tapirs</div><div class="fp-cups">Champions 2025 &middot; lead series 4&ndash;2</div></div>
+              <div class="fp-tm"><div class="fp-tm-top"><span class="fp-seed">4</span><span class="fp-tm-n">Minnows</span></div><div class="fp-tm-st">v Sleazehawks</div><div class="fp-cups">Champions 2018, 2024 &middot; lead series 6&ndash;2</div></div>
+              <div class="fp-tm"><div class="fp-tm-top"><span class="fp-seed">5</span><span class="fp-tm-n">Sleazehawks</span></div><div class="fp-tm-st">at Minnows</div><div class="fp-cups"><span class="none">No titles</span></div></div>
+              <div class="fp-tm"><div class="fp-tm-top"><span class="fp-seed">6</span><span class="fp-tm-n">Tapirs</span></div><div class="fp-tm-st">at Dak Pics</div><div class="fp-cups">Champions 2022 &middot; runners-up 2025</div></div>
+            </div>
+            <p class="dc-lead">Four of the six have won this league before. The <strong>Pangolins</strong> have not. They went 0&ndash;14 in 2018 and finished ninth in the 2024 regular season. Now they are the top seed. The Pangolins and the Waterboys watch Week 15 from the sofa.</p>
+          </div>
+
+          <p class="dc-lead">This office will not be publishing odds this time.</p>
+
+          <div class="news-footer">Clarence Laude &mdash; Editor in Chief, The No Punt Intended Gazette</div>
+        </article>
+
+      <div class="archive-section">
+        <div class="archive-hd">Archive</div>
+        <details class="archive-item">
+          <summary>
+            <span class="archive-item-title">Six Seats, Seven Teams</span>
+            <span class="archive-item-meta">1 December 2026</span>
+            <span class="archive-chevron">&#9658;</span>
+          </summary>
+          <div class="archive-body">
         <!-- ===== Article: Six Seats, Seven Teams ===== -->
         <article class="news-article">
           <div class="masthead">
@@ -8461,9 +8700,8 @@
 
           <div class="news-footer">Clarence Laude &mdash; Editor in Chief, The No Punt Intended Gazette</div>
         </article>
-
-      <div class="archive-section">
-        <div class="archive-hd">Archive</div>
+          </div>
+        </details>
         <details class="archive-item">
           <summary>
             <span class="archive-item-title">This Office Has Been Through The Archive</span>
